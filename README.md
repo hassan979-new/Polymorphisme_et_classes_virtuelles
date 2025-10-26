@@ -18,12 +18,12 @@ Ce document regroupe plusieurs projets C++ illustrant des concepts avancés de l
 ## 📂 Project Structure
 ````
 projets
-├── SortieAudio/
-│   └── sortie_audio.cpp
-├── Lumiere/
-│   └── lumiere.cpp
-├── PluginTexte/
-│   └── plugin_texte.cpp
+├── GestionperipheriquesAudio/
+│   └── SortieAudio.cpp
+├── MoteurRendu3D/
+│   └── MoteurRendu3D.cpp
+├── SystemePluginsTraitementTexte/
+│   └── SystemePluginsTraitementTexte.cpp
 └── README.md
 ````
 
@@ -87,7 +87,7 @@ Trois classes dérivées :
 
 
 ### Gestion de périphériques audio :
-
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/688b9ad4-18f7-4772-8214-154fb9bd8eb6" />
 ### Moteur de rendu 3D : 
 ##### input:
 ```
@@ -97,6 +97,7 @@ vector<Vec3> points = {
         Vec3(3, 3, 3)};
 ```
 ##### output
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/bffb824f-a6c2-429f-9ff4-b22a9eabc124" />
 ### Système de plugins de traitement de texte :
 ##### input:
 ```
@@ -104,6 +105,13 @@ string texte1 = "bonjor mensio";
 string texte2 = "Binvonie mensio";
 ```
 ##### output
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/0bddcf6c-556d-4aab-90ef-3157b7073870" />
+##### input:
+```
+string texte3 = "Under the silver hum of the streetlights, a forgotten notebook fluttered against the curb. Inside, the pages whispered half-finished sentences about time, dreams, and coffee stains that looked suspiciously like continents. Somewhere far away, a clock decided to tick slower, just to see if anyone would notice.Meanwhile, a cat named Algorithm watched the world refresh itself every few seconds, convinced that reality was nothing more than a poorly optimized loop.";
+```
+##### output
+- <img width="1920" height="1008" alt="image" src="https://github.com/user-attachments/assets/fcd39698-9826-4703-9b88-e1598eccd755" />
 ## 💡 Concepts Practiced
 
 - Interfaces abstraites pour modéliser des comportements génériques
